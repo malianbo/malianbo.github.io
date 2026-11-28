@@ -1,5 +1,6 @@
 ﻿{
   "data": [
+["20261128","Call for Paper '2027 IJCNN Special Session' ","学术交流","https://mp.weixin.qq.com/s/uuXRCGQWfH0vKqEr45egyw"],
 ["20260222","[News]IB-IUMAD被CCF A类会议 CVPR 录用","学术成果","https://mp.weixin.qq.com/s/E6TUvb6sTluZ_KDfiqjWxw"],
 ["20260101","[News] 课题组马连博教授受邀担任 《IEEE TNNLS》 副主编（Associate Editor）","学术交流","https://mp.weixin.qq.com/s/M2t1iU9ZEmtBG4kJeM3l7A"],
 
